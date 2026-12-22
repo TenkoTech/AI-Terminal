@@ -1,0 +1,68 @@
+{
+  "id": "tenko.panel.chats",
+  "name": "AI Terminal tabs",
+  "version": "0.3.2",
+  "description": "Arrange the AI Terminal. Choose whether the session tabs sit above or below the conversation, Started and Not started headings, the details shown with each tab's name, copy shortcuts for the active session on the panel's action bar and a single row of tabs. Tenko starts a conversation only when you click Start conversation and keeps running sessions open.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "panelLayout": {
+      "widget": "tools",
+      "surface": "chats"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "AI Terminal tabs",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Layout",
+          "default": "work",
+          "options": [
+            {
+              "value": "work",
+              "label": "Switch sessions"
+            },
+            {
+              "value": "browse",
+              "label": "Browse all tabs"
+            },
+            {
+              "value": "new",
+              "label": "Start from an empty tab"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "ai-terminal",
+      "description": "Open the AI Terminal and navigate its agent session tabs and controls.",
+      "keywords": [
+        "ai terminal",
+        "agent terminal",
+        "ai terminal tabs",
+        "terminal session",
+        "agent session tabs"
+      ],
+      "domains": [
+        "development",
+        "navigation"
+      ]
+    }
+  }
+}
