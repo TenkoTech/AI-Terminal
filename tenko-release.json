@@ -1,7 +1,7 @@
 {
   "schema": "tenko.public-plugin/v1",
   "id": "tenko.panel.chats",
-  "tag": "v0.3.2",
+  "tag": "v0.3.3",
   "files": [
     {
       "path": ".gitattributes",
@@ -26,12 +26,12 @@
     {
       "path": "README.md",
       "bytes": 2228,
-      "sha256": "7db5338826b8b32f56f70abb9e996a9dda02c3b9ee86bba0622665cf31e2babf"
+      "sha256": "6a74669967d1eb10e1dd3b39e67054ffae5e0141c5b2174e99dd81ac1a6eeb84"
     },
     {
       "path": "manifest.json",
-      "bytes": 1822,
-      "sha256": "cf6672639ca0bcce246b82a6bd608e13663f72d3453d55b0ccc21a647163d36e"
+      "bytes": 1992,
+      "sha256": "e9de8d54f57abf44c23b0c9998e8a0c02d629ff42f4afa10d7c9d01316bb0c0d"
     },
     {
       "path": "sdk/Cargo.toml",
@@ -61,14 +61,14 @@
   ],
   "assets": [
     {
-      "path": "de43f8f08d9c4a5e77c3bd0ad3bc25079b1411b28eba6ba345be398260b65d63.json",
-      "bytes": 27931,
-      "sha256": "de43f8f08d9c4a5e77c3bd0ad3bc25079b1411b28eba6ba345be398260b65d63"
+      "path": "13ca10460aca1133b523b6dbec36c3c52e4b3377bbc7cf3206e8ec75f8a66182.json",
+      "bytes": 28130,
+      "sha256": "13ca10460aca1133b523b6dbec36c3c52e4b3377bbc7cf3206e8ec75f8a66182"
     },
     {
-      "path": "tenko.panel.chats-0.3.2.tar.gz",
-      "bytes": 57803,
-      "sha256": "bf29b193af045d733b92945a7b17e6ac3853b78f6e7001ee12dc294c1f736d1d"
+      "path": "tenko.panel.chats-0.3.3.tar.gz",
+      "bytes": 57885,
+      "sha256": "0f181011ac45413a4ca209af4328cee1c1c7f66f44065ac2c2a03c378c9bf028"
     }
   ]
 }

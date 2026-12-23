@@ -1,9 +1,22 @@
 {
   "id": "tenko.panel.chats",
   "name": "AI Terminal tabs",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Arrange the AI Terminal. Choose whether the session tabs sit above or below the conversation, Started and Not started headings, the details shown with each tab's name, copy shortcuts for the active session on the panel's action bar and a single row of tabs. Tenko starts a conversation only when you click Start conversation and keeps running sessions open.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "tools.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings"
+    ],
+    "optional": [
+      "document"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
